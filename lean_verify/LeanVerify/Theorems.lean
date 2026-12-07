@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms magnetoreception_north_reentrancy_blocked
+#print axioms magnetoreception_north_underpaid_rejected
+#print axioms magnetoreception_north_zero_owner_rejected
+#print axioms magnetoreception_north_mint_preserves_cap
+#print axioms magnetoreception_north_mint_conserves_supply_diff
+end LeanVerify
